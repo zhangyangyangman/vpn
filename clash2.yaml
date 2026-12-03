@@ -118,7 +118,7 @@ proxy-providers: # 注意：旧的 source/clash-meta.yaml 已 404，改用 sourc
       interval: 120
   v2rayshare:
     type: http
-    url: https://static.v2rayshare.net/2026/12/20261202.yaml
+    url: https://static.v2rayshare.net/2026/12/20261203.yaml
     interval: 30
     health-check:
       enable: true
@@ -134,7 +134,7 @@ proxy-providers: # 注意：旧的 source/clash-meta.yaml 已 404，改用 sourc
       interval: 120
   freenode:
     type: http
-    url: https://free.datiya.com/uploads/20261201-clash.yaml
+    url: https://free.datiya.com/uploads/20261203-clash.yaml
     interval: 30
     health-check:
       enable: true
@@ -142,7 +142,7 @@ proxy-providers: # 注意：旧的 source/clash-meta.yaml 已 404，改用 sourc
       interval: 120
   zaixianyouxi:
     type: http
-    url: https://sfdr.zaixianyouxi.dpdns.org/uploads/2026/12/20261202.yaml
+    url: https://sfdr.zaixianyouxi.dpdns.org/uploads/2026/12/20261203.yaml
     interval: 30
     health-check:
       enable: true
@@ -158,7 +158,7 @@ proxy-providers: # 注意：旧的 source/clash-meta.yaml 已 404，改用 sourc
       interval: 120
   clashxw0:
     type: http
-    url: https://node.freeclashnode.com/uploads/2026/12/0-20261202.yaml
+    url: https://node.freeclashnode.com/uploads/2026/12/0-20261203.yaml
     interval: 30
     health-check:
       enable: true
@@ -166,7 +166,7 @@ proxy-providers: # 注意：旧的 source/clash-meta.yaml 已 404，改用 sourc
       interval: 120
   clashxw1:
     type: http
-    url: https://node.freeclashnode.com/uploads/2026/12/1-20261202.yaml
+    url: https://node.freeclashnode.com/uploads/2026/12/1-20261203.yaml
     interval: 30
     health-check:
       enable: true
@@ -174,7 +174,7 @@ proxy-providers: # 注意：旧的 source/clash-meta.yaml 已 404，改用 sourc
       interval: 120
   clashxw2:
     type: http
-    url: https://node.freeclashnode.com/uploads/2026/12/2-20261202.yaml
+    url: https://node.freeclashnode.com/uploads/2026/12/2-20261203.yaml
     interval: 30
     health-check:
       enable: true
@@ -182,7 +182,7 @@ proxy-providers: # 注意：旧的 source/clash-meta.yaml 已 404，改用 sourc
       interval: 120
   clashxw3:
     type: http
-    url: https://node.freeclashnode.com/uploads/2026/12/3-20261202.yaml
+    url: https://node.freeclashnode.com/uploads/2026/12/3-20261203.yaml
     interval: 30
     health-check:
       enable: true
@@ -368,8 +368,8 @@ proxy-groups:
     # # 轮询
     strategy:
       round-robin
-      # 最小时延
-      # strategy: least-latency
+    # 最小时延
+    # strategy: least-latency
     # 粘性会话,将特定的用户会话绑定到同一台服务器上
     # strategy: sticky-sessions
     # 最小负载
@@ -611,6 +611,7 @@ rules: # 下面的规则是通过上面的rule-provider来确定的
   - RULE-SET,telegramcidr,select
   - GEOSITE,google,select
 
+  - DOMAIN-SUFFIX,oppomobile.com,select
   - DOMAIN-SUFFIX,docker.com,select
   - DOMAIN-SUFFIX,githubrowcontent.com,select
   - DOMAIN-SUFFIX,githubusercontent.com,select
