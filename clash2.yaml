@@ -610,7 +610,13 @@ rules: # 下面的规则是通过上面的rule-provider来确定的
   - RULE-SET,telegramcidr,select
   - GEOSITE,google,select
 
+  - DOMAIN-SUFFIX,coloros.com,select
+  - DOMAIN-SUFFIX,nearme.com.cn,select
+  - DOMAIN-SUFFIX,allawnos.com,select
+  - DOMAIN-SUFFIX,myoppo.com,select
+  - DOMAIN-SUFFIX,oppostore.com.com,select
   - DOMAIN-SUFFIX,oppomobile.com,select
+  - DOMAIN-SUFFIX,oppo.com,select
   - DOMAIN-SUFFIX,docker.com,select
   - DOMAIN-SUFFIX,githubrowcontent.com,select
   - DOMAIN-SUFFIX,githubusercontent.com,select

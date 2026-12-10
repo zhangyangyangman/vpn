@@ -615,7 +615,14 @@ rules: # 这些是自定义规则，想要的可以继续加。
   - DOMAIN-SUFFIX,spring.io,DIRECT
   - DOMAIN-SUFFIX,7-zip.org,DIRECT
 
+
+  - DOMAIN-SUFFIX,coloros.com,select
+  - DOMAIN-SUFFIX,nearme.com.cn,select
+  - DOMAIN-SUFFIX,allawnos.com,select
+  - DOMAIN-SUFFIX,myoppo.com,select
+  - DOMAIN-SUFFIX,oppostore.com.com,select
   - DOMAIN-SUFFIX,oppomobile.com,select
+  - DOMAIN-SUFFIX,oppo.com,select
   - DOMAIN-SUFFIX,docker.com,select
   - DOMAIN-SUFFIX,githubrowcontent.com,select
   - DOMAIN-SUFFIX,githubusercontent.com,select
