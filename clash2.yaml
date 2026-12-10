@@ -685,6 +685,18 @@ rules: # 下面的规则是通过上面的rule-provider来确定的
   - DOMAIN-SUFFIX,wukong.com,select
   - DOMAIN-SUFFIX,zijieimg.com,select
   - DOMAIN-SUFFIX,zjbyte.com,select
+  # 以下补充自 blackmatrix7 抖音规则、NodeSeek 实抓规则与 vle 短视频规则
+  - DOMAIN-SUFFIX,idouyinvod.com,select
+  - DOMAIN-SUFFIX,ixiguavideo.com,select
+  - DOMAIN-SUFFIX,byteeffecttos.com,select
+  - DOMAIN-SUFFIX,ecombdimg.com,select
+  - DOMAIN-SUFFIX,bytehwm.com,select
+  - DOMAIN-SUFFIX,bytecdn.com,select
+  - DOMAIN-SUFFIX,bytedangce.com,select
+  - DOMAIN-SUFFIX,bytefcdnrd.com,select
+  - DOMAIN-SUFFIX,qishui.com,select
+  - DOMAIN-KEYWORD,douyin,select
+  - DOMAIN-KEYWORD,awememusicpgc,select
 
   # 网易云音乐
   - DOMAIN-SUFFIX,music.163.com,select
